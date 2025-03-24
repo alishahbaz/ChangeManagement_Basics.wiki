@@ -1,0 +1,4 @@
+Change Management Basics
+
+Organizational Change is necessary for companies to succeed and grow.
+without the effective change management companies transition could be rocky and expensive.
