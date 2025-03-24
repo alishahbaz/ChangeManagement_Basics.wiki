@@ -11,3 +11,5 @@ Ultimately, lack of effective change management can lead the organization to fai
 - Close the Plan
 - CCMP - Certified Change Management Professional - Overview
 
+
+
