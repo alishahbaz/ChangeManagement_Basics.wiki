@@ -1,3 +1,6 @@
 ### Change Management Trends.
 
-Top 7 Change Management certifications
+- Top 7 Change Management certifications
+- Studies
+- Personalization
+
