@@ -4,3 +4,6 @@
 - Studies
 - Personalization
 
+Change Management is dynamic
+
+
