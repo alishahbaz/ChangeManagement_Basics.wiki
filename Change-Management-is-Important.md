@@ -4,4 +4,6 @@
 
 -  Suppose ::: Members of business >> Provide Perfect requirements of new process/service >> Business analyst from IT took perfect notes >> 
                Developers perfectly understood the notes and make a perfect service >> Project Manager delivered it ahead of deadline. 
-               (All of this could happen perfectly and project could still Fail)
+               (All of this could happen perfectly and project could still Fail) - users of new system need to know why system changed, why 
+               new way is better, they need to know how it works, and they have to get reassurance from thier boss. Adoption is key to 
+               successful change management.
