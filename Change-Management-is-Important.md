@@ -7,3 +7,4 @@
                (All of this could happen perfectly and project could still Fail) - users of new system need to know why system changed, why 
                new way is better, they need to know how it works, and they have to get reassurance from thier boss. Adoption is key to 
                successful change management.
+- Adoption:    Adoption is measure of success of change. and good change management is key to adoption.
