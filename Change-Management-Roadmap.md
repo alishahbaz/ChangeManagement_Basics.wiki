@@ -1,4 +1,4 @@
-### Change Management Basics
+### Change Management Roadmap
 
 Organizational Change is necessary for companies to succeed and grow.
 without the effective change management companies transition could be rocky and expensive in terms of both time and resources.
