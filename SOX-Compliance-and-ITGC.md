@@ -5,11 +5,10 @@
 - Discuss SOX compliance in relation to IT Change Management General Controls.
 - Present information in a straightforward, jargon-free manner to improve understanding of SOX compliance.
 
-## Chinma Kar’s Background
-- Works as a Technology Risk Consultant at EY (US offices).
+## Background
+- Works as a Technology Risk Consultant
 - IT Auditor for financial statement audits and technology auditing of public companies.
 - Passed ISACA CRISC and CISA exams.
-- Open to answering questions via LinkedIn.
 
 ## Disclaimer
 - Discussion reflects individual opinions and experience-based learnings.
